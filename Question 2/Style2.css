@@ -1,0 +1,42 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+h1{
+    margin-left: 10px;
+}
+.aside{
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    width: 20px;
+    height: 120%;
+    border-radius: 10px;
+}
+li:hover{
+    cursor: pointer;
+    background-color: aqua;
+}
+    
+    #toggle:checked ~ .profile {
+        display: none;
+    }
+    
+    #toggle {
+        display: none;
+    }
+    
+    
+    #toggle:checked ~ .open {
+        display: block;
+    }
+    
+    .open {
+        display: none;
+    }
+    
+    #toggle:checked ~ .close {
+        display: none;
+    }
+    git remote add origin https://github.com/BhaveshKumar8-7/Bhavesh_2512292_E.git
